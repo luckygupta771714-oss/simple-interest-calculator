@@ -7,3 +7,4 @@ Thank you for considering contributing to the Simple Interest Calculator!
 2. Create a new branch for your feature or bug fix.
 3. Make your changes and commit them with clear messages.
 4. Push your branch and open a Pull Request.
+All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome
